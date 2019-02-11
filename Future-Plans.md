@@ -1,10 +1,13 @@
 ### Before States
 We plan on adding features including (but not limited to):
-* Adding three more levels (Prison, Cleric, and Elder)
-* Adding in GUIs to chests (and other objects)
-* Move all documentation in game
-* Add in more enemy types
-* Improve unfinished textures
-* Add in more audio tracks
-* Compress code (Clean it up)
-* Potentially Add Mobile Support
+* Add Three More Levels (Prison, Cleric, and Elder)
+* Add in GUIs for Chests (and Other Objects)
+* Move All Documentation in-Game
+* Add More Enemy Types
+* Improve Unfinished Textures
+* Add in More Audio Tracks
+* Compress Code (Clean it up)
+
+Note: The following will be completed (if possible) if we have enough time, do not expect these to be implemented
+* Add Mobile Support
+* Add Easter Eggs
