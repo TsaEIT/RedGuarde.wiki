@@ -11,3 +11,8 @@ We plan on adding features including (but not limited to):
 Note: The following will be completed (if possible) if we have enough time, do not expect these to be implemented
 * Add Mobile Support
 * Add Easter Eggs
+
+
+
+We Admit, as of February 2019, There Are No Future Plans on Continuing Farther Then Necessary.
+We Currently Consider The Current Storyline 'Dry', but we may Make a Similar Game With a More Complex Story.
